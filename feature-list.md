@@ -3,7 +3,6 @@
 * R: As a current user, I want to be able to see other questions and answers from other users so I can see what is being asked.
 
 ## Questions
-
 As a current user, logged-in user...
 
 * Ability to Create a Question
@@ -12,7 +11,6 @@ As a current user, logged-in user...
 * Ability to See all Questions
 
 ## Answers
-
 As a current user, logged-in user...
 
 * Ability to Create an Answer
