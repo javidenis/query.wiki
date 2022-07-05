@@ -6,6 +6,4 @@ Welcome to the amazing wiki!
 
 [User Stories](./user-stories)
 
-[API Routes](./api-routes)
-
 [Wire Frames](./wire-frames)
