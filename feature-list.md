@@ -5,15 +5,15 @@
 ## Questions
 As a current user, logged-in user...
 
-* Ability to Create a Question
-* Ability to Edit a Question
-* Ability to Delete a Question
-* Ability to See all Questions
+* C: I want to be able to create a Question so that I can get solutions to my problem.
+* R: I want for myself and others to be able to see the Questions.
+* U: I want to be able to update the details of a Question should circumstances change.
+* D: I want to be able to delete a Question if an Answer is no longer needed.
 
 ## Answers
 As a current user, logged-in user...
 
-* Ability to Create an Answer
-* Ability to Edit a Answer
-* Ability to Delete a Answer
-* Ability to See all Answers
+* C: I want to be able to create an Answer so that I can help solve other peoples problems.
+* R: I want for myself and others to be able to see the Answers in each Question.
+* U: I want to be able to update the details of an Answer should circumstances change.
+* D: I want to be able to delete an Answer if it's no longer needed.
