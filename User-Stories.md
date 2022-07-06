@@ -17,3 +17,10 @@ As a current user, logged-in user...
 * R: I want for myself and others to be able to see the Answers in each Question.
 * U: I want to be able to update the details of an Answer should circumstances change.
 * D: I want to be able to delete an Answer if it's no longer needed.
+
+## Up-vote
+As a current user, logged-in user...
+
+* C: I want to be able to Up-vote a Question so people can see how good of a Question is.
+* R: I want for myself and others to be able to see the total of Up-votes in each Question.
+* D: I want to be able to delete an Up-vote if it's no longer needed by clicking on the Up-vote button.
