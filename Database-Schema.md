@@ -1,3 +1,5 @@
 Database Schema
-![db](https://user-images.githubusercontent.com/59179145/177424984-59b4ae63-286a-4a03-ac2f-d9a89b7d0919.png)
+
+![db](https://user-images.githubusercontent.com/59179145/177587740-3d59bd9c-f156-400d-bf31-ad93499dc2af.png)
+
 https://drawsql.app/appacademy-19/diagrams/amazing#
