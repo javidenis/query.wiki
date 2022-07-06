@@ -10,3 +10,7 @@
 * Ability to Delete an Answer
 * Ability to See all Answers in each Question
 
+## Up-vote
+* Ability to Up-vote a Question
+* Ability to Delete an Up-vote by clicking on the button again
+* Ability to See the total of Up-votes in each Question
